@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:provider/provider.dart';
 import 'providers/auth_provider.dart';
 import 'providers/attendance_provider.dart';
@@ -6,8 +7,16 @@ import 'screens/login_screen.dart';
 import 'screens/teacher_dashboard.dart';
 import 'screens/admin_dashboard.dart';
 
-void main() {
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  
+  // Initialize Firebase safely with error handling fallback for offline/emulator testing
+  try {
+    await Firebase.initializeApp();
+  } catch (e) {
+    debugPrint('Firebase initialization note: $e (Running with local mock database state)');
+  }
+
   runApp(const DigitalSchoolAttendanceApp());
 }
 
