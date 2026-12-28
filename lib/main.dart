@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:provider/provider.dart';
+import 'firebase_options.dart';
 import 'providers/auth_provider.dart';
 import 'providers/attendance_provider.dart';
 import 'screens/login_screen.dart';
@@ -10,9 +11,10 @@ import 'screens/admin_dashboard.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   
-  // Initialize Firebase safely with error handling fallback for offline/emulator testing
   try {
-    await Firebase.initializeApp();
+    await Firebase.initializeApp(
+      options: DefaultFirebaseOptions.currentPlatform,
+    );
   } catch (e) {
     debugPrint('Firebase initialization note: $e (Running with local mock database state)');
   }
@@ -35,14 +37,22 @@ class DigitalSchoolAttendanceApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         theme: ThemeData(
           useMaterial3: true,
-          colorScheme: ColorScheme.fromSeed(
-            seedColor: const Color(0xFF0F172A),
-            primary: const Color(0xFF0F172A),
-            secondary: const Color(0xFF6366F1),
-            tertiary: const Color(0xFF0EA5E9),
+          brightness: Brightness.light,
+          colorScheme: const ColorScheme.light(
+            primary: Color(0xFF0F172A),
+            onPrimary: Colors.white,
+            secondary: Color(0xFF6366F1),
+            onSecondary: Colors.white,
             surface: Colors.white,
+            onSurface: Color(0xFF0F172A),
+            error: Color(0xFFDC2626),
+            onError: Colors.white,
           ),
           scaffoldBackgroundColor: const Color(0xFFF1F5F9),
+          textTheme: ThemeData.light().textTheme.apply(
+            bodyColor: const Color(0xFF0F172A),
+            displayColor: const Color(0xFF0F172A),
+          ),
           appBarTheme: const AppBarTheme(
             elevation: 0,
             centerTitle: false,
@@ -50,10 +60,11 @@ class DigitalSchoolAttendanceApp extends StatelessWidget {
             foregroundColor: Colors.white,
           ),
           cardTheme: CardThemeData(
-            elevation: 3,
-            shadowColor: Colors.black.withOpacity(0.1),
+            elevation: 2,
+            color: Colors.white,
+            shadowColor: Colors.black.withOpacity(0.08),
             shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(18),
+              borderRadius: BorderRadius.circular(16),
             ),
           ),
           elevatedButtonTheme: ElevatedButtonThemeData(
