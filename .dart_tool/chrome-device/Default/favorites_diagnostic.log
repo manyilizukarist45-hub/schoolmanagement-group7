@@ -1,0 +1,17 @@
+2026-12-28 10:14:17.222: [INFO] CurrentProfilePath: C:\Users\beatus\AppData\Local\Temp\flutter_tools.269f02c\flutter_tools_chrome_device.49e520c7\Default
+2026-12-28 10:14:17.222: [INFO] Profiles total count: 1
+2026-12-28 10:14:17.222: [INFO] Profile: name=Your Chrome path=C:\Users\beatus\AppData\Local\Temp\flutter_tools.269f02c\flutter_tools_chrome_device.49e520c7\Default lastActive=null
+2026-12-28 10:14:17.222: [INFO] LastUsedProfileDir: C:\Users\beatus\AppData\Local\Temp\flutter_tools.269f02c\flutter_tools_chrome_device.49e520c7\Default
+2026-12-28 10:14:17.222: [INFO] VisibilityChanged: 0
+2026-12-28 10:14:17.331: [INFO] OnDoneLoading sync enabled: 0
+2026-12-28 10:14:17.331: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-28 10:14:17.331: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-28 10:14:17.331: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-28 10:14:17.362: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-28 10:14:18.284: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-28 10:14:18.318: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-28 10:14:18.347: [INFO] Primary account changed.
+2026-12-28 10:14:18.347: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-12-28 10:14:18.364: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-28 10:14:18.367: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-28 10:58:51.090: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

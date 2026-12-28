@@ -1,0 +1,6 @@
+2026/12/28-13:58:40.145 44e4 Creating DB C:\Users\beatus\AppData\Local\Temp\flutter_tools.269f02c\flutter_tools_chrome_device.49e520c7\Default\IndexedDB\http_localhost_57560.indexeddb.leveldb since it was missing.
+2026/12/28-13:58:40.195 44e4 Delete type=3 #1
+2026/12/28-13:58:40.277 4240 Level-0 table #5: started
+2026/12/28-13:58:40.285 4240 Level-0 table #5: 1692 bytes OK
+2026/12/28-13:58:40.296 4240 Delete type=0 #3
+2026/12/28-13:58:40.299 44e4 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
